@@ -1,0 +1,35 @@
+.summary-card {
+  padding: 20px 22px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.summary-card-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: var(--color-info-tint);
+  color: var(--color-brown);
+}
+
+.tone-success .summary-card-icon { background: var(--color-success-tint); color: #44623f; }
+.tone-warning .summary-card-icon { background: var(--color-warning-tint); color: #93650f; }
+.tone-danger .summary-card-icon { background: var(--color-danger-tint); color: #9a3f30; }
+.tone-accent .summary-card-icon { background: var(--color-beige); color: var(--color-brown); }
+
+.summary-card-label {
+  font-size: 12.5px;
+  color: var(--color-text-secondary);
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.summary-card-value {
+  font-size: 24px;
+  color: var(--color-brown);
+}

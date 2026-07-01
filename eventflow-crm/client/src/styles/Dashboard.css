@@ -1,0 +1,158 @@
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.dashboard-charts {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.chart-card {
+  padding: 22px;
+}
+
+.chart-card h3 {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.chart-wrap {
+  height: 260px;
+  position: relative;
+}
+
+.dashboard-bottom {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.recent-leads-card, .upcoming-events-card {
+  padding: 22px;
+}
+
+.card-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.card-section-header h3 {
+  font-size: 15px;
+}
+
+.card-link {
+  font-size: 13px;
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.card-link:hover {
+  text-decoration: underline;
+}
+
+.table-link {
+  font-weight: 600;
+  color: var(--color-brown);
+}
+
+.table-link:hover {
+  color: var(--color-accent);
+}
+
+.upcoming-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.upcoming-list li a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 8px;
+  border-radius: var(--radius-sm);
+  transition: background 0.2s var(--ease);
+}
+
+.upcoming-list li a:hover {
+  background: var(--color-bg);
+}
+
+.upcoming-date {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--radius-sm);
+  background: var(--color-beige);
+  color: var(--color-brown);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.upcoming-day {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  font-family: var(--font-heading);
+}
+
+.upcoming-month {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.upcoming-client {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.upcoming-meta {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.revenue-banner {
+  padding: 24px 28px;
+  background: linear-gradient(120deg, var(--color-brown), #6e4c40);
+  border: none;
+}
+
+.revenue-label {
+  color: #e8d9cd;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.revenue-banner h2 {
+  color: #FFFDF8;
+  font-size: 28px;
+}
+
+@media (max-width: 1200px) {
+  .summary-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .dashboard-charts, .dashboard-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .summary-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
